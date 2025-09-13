@@ -1,0 +1,37 @@
+#include<stdio.h>
+
+int main () {
+    char fullName[30];
+    char classSection[20];
+    int f_number;
+    int s_number;
+
+    printf("Enter Complete Name: ");
+    fgets(fullName, sizeof(fullName), stdin);
+
+    printf("Enter Section: ");
+    fgets(classSection, sizeof(classSection), stdin);
+
+    printf("Enter first number: ");
+    scanf("%d", &f_number);
+
+    printf("Enter second number: ");
+    scanf("%d", &s_number);
+
+    printf("Student Calculator\n");
+
+    printf("\n");
+
+    printf("Student Name: %s\n", fullName);
+    printf("Section: %s\n", classSection);
+
+    printf("%d + %d = ", f_number, s_number);
+    printf("%d\n", f_number + s_number);
+    printf("%d - %d = ", f_number, s_number);
+    printf("%d\n", f_number - s_number);
+    printf("%d * %d = ", f_number, s_number);
+    printf("%d\n", f_number * s_number);
+    printf("%d / %d = ", f_number, s_number);
+    printf("%d\n", f_number / s_number);
+    return 0;
+}
